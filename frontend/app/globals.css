@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --app-bg: #f5f7fb;
+}
+
+body {
+  font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+
+.field {
+  @apply h-12 w-full rounded-2xl border border-slate-200 bg-white px-4 text-sm text-slate-900 outline-none transition focus:border-slate-400;
+}

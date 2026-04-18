@@ -1,0 +1,10 @@
+.next/
+node_modules/
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.log
+backend/src/TaskFlow.WebApi/appsettings.Local.json
+frontend/.env.local

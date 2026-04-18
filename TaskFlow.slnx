@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/backend/" />
+  <Folder Name="/backend/src/">
+    <Project Path="backend/src/TaskFlow.Application/TaskFlow.Application.csproj" />
+    <Project Path="backend/src/TaskFlow.Domain/TaskFlow.Domain.csproj" />
+    <Project Path="backend/src/TaskFlow.Infrastructure/TaskFlow.Infrastructure.csproj" />
+    <Project Path="backend/src/TaskFlow.WebApi/TaskFlow.WebApi.csproj" />
+  </Folder>
+</Solution>
